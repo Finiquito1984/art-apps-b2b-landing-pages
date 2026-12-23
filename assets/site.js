@@ -1,3 +1,5 @@
 // Pricing toggle (Monthly/Annual) + FAQ accordion. No network calls.
 document.querySelectorAll('.pricing').forEach(function(p){function set(v){p.querySelectorAll('[data-set]').forEach(function(b){b.classList.toggle('on',b.dataset.set===v)});p.querySelectorAll('[data-plan]').forEach(function(c){c.classList.toggle('main',c.dataset.plan===v)})}p.querySelectorAll('[data-set]').forEach(function(b){b.addEventListener('click',function(){set(b.dataset.set)})});set(p.dataset.default)});
 document.querySelectorAll('.faq details').forEach(function(d){d.addEventListener('toggle',function(){if(d.open)document.querySelectorAll('.faq details').forEach(function(o){if(o!==d)o.open=false})})});
+// Primary install button follows the visitor's browser; the others become secondary.
+(function(){var u=navigator.userAgent,me=/Edg\//.test(u)?'edge':/Firefox\//.test(u)?'firefox':'chrome';document.querySelectorAll('.ctas').forEach(function(c){var b=[].slice.call(c.querySelectorAll('[data-store]'));if(b.length<2)return;var m=b.filter(function(a){return a.dataset.store===me})[0]||b[0];c.insertBefore(m,c.firstChild);b.forEach(function(a){if(a!==m)a.classList.add('alt')})})})();
