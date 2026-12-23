@@ -56,7 +56,7 @@ details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px so
 <div class="demo" aria-label="Sample of InvoicesZip output"><div class="bar"><img src="assets/img/invoiceszip-icon128.png" alt=""><span>Try it: which orders do you need?</span></div>
 <div class="seg" id="range"></div><div class="zip"><span id="zn"></span><span id="zc"></span></div><div id="rows" tabindex="0" aria-label="Files in the ZIP"></div>
 <div class="note">Sample orders. The CSV lists every order, even those with no invoice PDF.</div></div></div></section>
-<section class="facts"><div class="in"><p><b>20 free</b>invoices every month</p><p><b>6 stores</b>US, UK, Germany, France, Spain, Italy</p><p><b>3 browsers</b>Chrome, Edge and Firefox</p><p><b>No upload</b>invoices never reach our servers</p></div></section>
+<section class="facts"><div class="in"><p><b>20 free</b>invoices every month</p><p><b>23 stores</b>from the US to Japan, plus Amazon Business</p><p><b>3 browsers</b>Chrome, Edge and Firefox</p><p><b>No upload</b>invoices never reach our servers</p></div></section>
 
 <section class="band lime"><div class="in two"><div><h2>What does doing it by hand cost you?</h2><p class="sub">Open the order, find the invoice, save it, rename it, type the total. Put in your own numbers.</p>
 <label for="n">Invoices a month <output id="no"></output></label><input type="range" id="n" min="5" max="300" step="5" value="40">
@@ -94,7 +94,7 @@ const pick=s=>S[s][me]?me:Object.keys(S[s])[0];
 document.querySelectorAll('[data-get]').forEach(a=>{const b=pick(a.dataset.get);a.href=S[a.dataset.get][b];if(a.textContent.startsWith('Add'))a.textContent='Add to '+N[b]+', free'});
 $('alt').innerHTML='Also for '+Object.keys(S.invoiceszip).filter(b=>b!==pick('invoiceszip')).map(b=>`<a href="${S.invoiceszip[b]}">${N[b]}</a>`).join(' and ')+'. No account for the free plan.';
 const P={"invoiceszip": "invoiceszip-popup-date-range", "vatly": "vatly-popup-orders-1280x800", "mail2ledger": "mail2ledger-ledger-table-1280x800", "evidencevault": "evidencevault-ce3-audit-1280x800", "reimbursefinder": "reimbursefinder-amazon-cases-1280x800", "payouttidy": "payouttidy-etsy-reconciliation-1280x800", "facturbox": "facturbox-studio-batch-en-1280x800", "paygapdesk": "paygapdesk-studio-v110-overview-1280x800", "geoddskit": "geoddskit-v110-studio-batch-repaired-1280x800", "cbamsheet": "cbamsheet-studio-v1.1-cost-estimator-1280x800"};
-const T=[['invoiceszip','InvoicesZip','Download a year of Amazon invoices at once','One ZIP of PDFs and a CSV for VAT.','20 invoices a month free','$3.99 a month','amazon books'],
+const T=[['invoiceszip','InvoicesZip','Download a year of Amazon invoices at once','One ZIP of PDFs and a CSV for VAT, from 23 Amazon stores and Amazon Business.','20 invoices a month free','$3.99 a month','amazon books'],
 ['vatly','VATly','Turn Shopify orders into VAT invoices','Invoices and credit notes in bulk, with QuickBooks, Xero and Excel exports.','25 documents a month free','$4.99 a month','shop books'],
 ['mail2ledger','Mail2Ledger','Turn invoice emails into a ledger','Reads Gmail and Outlook invoices, checks the maths and packs them for your accountant.','15 invoices a month free','$3.99 a month','books'],
 ['evidencevault','EvidenceVault','Answer a chargeback with full evidence','Builds the PDF and ZIP for Stripe and Shopify disputes. No commission.','2 exports a month free','$4.99 a month','shop'],
