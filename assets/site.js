@@ -1,0 +1,3 @@
+// Pricing toggle (Monthly/Annual) + FAQ accordion. No network calls.
+document.querySelectorAll('.pricing').forEach(function(p){function set(v){p.querySelectorAll('[data-set]').forEach(function(b){b.classList.toggle('on',b.dataset.set===v)});p.querySelectorAll('[data-plan]').forEach(function(c){c.classList.toggle('main',c.dataset.plan===v)})}p.querySelectorAll('[data-set]').forEach(function(b){b.addEventListener('click',function(){set(b.dataset.set)})});set(p.dataset.default)});
+document.querySelectorAll('.faq details').forEach(function(d){d.addEventListener('toggle',function(){if(d.open)document.querySelectorAll('.faq details').forEach(function(o){if(o!==d)o.open=false})})});
