@@ -4,7 +4,13 @@ window.ART_STORE_LINKS={
   secqvault:{edge:"",firefox:""},
   match3way:{edge:"",firefox:""},
   paygapdesk:{edge:"",firefox:""},
-  nnncheck:{edge:"",firefox:""}
+  nnncheck:{edge:"",firefox:""},
+  sbompack:{edge:"",firefox:""},
+  cbamsheet:{edge:"",firefox:""},
+  geoddskit:{edge:"",firefox:""},
+  loadfilecheck:{edge:"",firefox:""},
+  tracelot204:{edge:"",firefox:""},
+  invoiceszip:{chrome:"https://chromewebstore.google.com/detail/invoiceszip-for-amazon/gpkofpbkdpjidijjfligaeoaiodjngkk",edge:"",firefox:"invoiceszip-for-amazon"}
 };
 // Empty value = keep fallback (Edge Add-ons search by slug / AMO slug URL).
 document.querySelectorAll('[data-store]').forEach(function(a){var l=window.ART_STORE_LINKS[a.dataset.slug];var v=l&&l[a.dataset.store];if(v)a.href=v.indexOf('http')===0?v:(a.dataset.store==='edge'?'https://microsoftedge.microsoft.com/addons/detail/'+v:'https://addons.mozilla.org/firefox/addon/'+v+'/');});
