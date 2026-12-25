@@ -10,7 +10,7 @@ window.ART_STORE_LINKS={
   geoddskit:{edge:"",firefox:""},
   loadfilecheck:{edge:"",firefox:""},
   tracelot204:{edge:"",firefox:""},
-  invoiceszip:{chrome:"https://chromewebstore.google.com/detail/invoiceszip-for-amazon/gpkofpbkdpjidijjfligaeoaiodjngkk",edge:"",firefox:"invoiceszip-for-amazon"},
+  invoiceszip:{chrome:"https://chromewebstore.google.com/detail/invoiceszip-for-amazon/gpkofpbkdpjidijjfligaeoaiodjngkk",edge:"https://microsoftedge.microsoft.com/addons/detail/invoiceszip-for-amazon/okhemahebpnejcnijbbkkcolielkghhd",firefox:"invoiceszip-for-amazon"},
   vatly:{chrome:"https://chromewebstore.google.com/detail/vatly-%E2%80%93-vat-invoices-for/jchehmadfbeckfckjdfgkmcdllnfppdh",edge:"",firefox:"vatly-vat-invoices-for-shopify"},
   mail2ledger:{edge:"",firefox:"mail2ledger-email-invoices"},
   evidencevault:{edge:"",firefox:"evidencevault-chargeback-evide"},
