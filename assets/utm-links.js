@@ -8,7 +8,17 @@
     '/art-apps-b2b-landing-pages/guides/download-all-amazon-invoices/': 'invoiceszip_guide_en',
     '/art-apps-b2b-landing-pages/guides/download-all-amazon-invoices/index.html': 'invoiceszip_guide_en',
     '/art-apps-b2b-landing-pages/guides/amazon-ryoshusho-ikkatsu-download/': 'invoiceszip_guide_ja',
-    '/art-apps-b2b-landing-pages/guides/amazon-ryoshusho-ikkatsu-download/index.html': 'invoiceszip_guide_ja'
+    '/art-apps-b2b-landing-pages/guides/amazon-ryoshusho-ikkatsu-download/index.html': 'invoiceszip_guide_ja',
+    '/art-apps-b2b-landing-pages/guides/amazon-rechnungen-gesammelt-herunterladen/': 'invoiceszip_guide_de',
+    '/art-apps-b2b-landing-pages/guides/amazon-rechnungen-gesammelt-herunterladen/index.html': 'invoiceszip_guide_de',
+    '/art-apps-b2b-landing-pages/guides/telecharger-toutes-factures-amazon/': 'invoiceszip_guide_fr',
+    '/art-apps-b2b-landing-pages/guides/telecharger-toutes-factures-amazon/index.html': 'invoiceszip_guide_fr',
+    '/art-apps-b2b-landing-pages/guides/descargar-todas-facturas-amazon/': 'invoiceszip_guide_es',
+    '/art-apps-b2b-landing-pages/guides/descargar-todas-facturas-amazon/index.html': 'invoiceszip_guide_es',
+    '/art-apps-b2b-landing-pages/guides/scaricare-tutte-fatture-amazon/': 'invoiceszip_guide_it',
+    '/art-apps-b2b-landing-pages/guides/scaricare-tutte-fatture-amazon/index.html': 'invoiceszip_guide_it',
+    '/art-apps-b2b-landing-pages/guides/baixar-notas-fiscais-amazon/': 'invoiceszip_guide_pt_br',
+    '/art-apps-b2b-landing-pages/guides/baixar-notas-fiscais-amazon/index.html': 'invoiceszip_guide_pt_br'
   };
   var campaign = sites[location.pathname];
   if (!campaign) return;
