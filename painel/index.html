@@ -4,8 +4,9 @@
 <link rel="icon" href="../assets/img/invoiceszip-icon128.png"><link rel="stylesheet" href="painel.css"></head><body>
 <header><b>ART Apps <span>Painel de visitas</span></b><div id="tools" hidden><button id="reload" type="button">Atualizar</button><button id="forget" type="button">Sair</button></div></header>
 <main>
-<section id="login" hidden><h1>Painel privado</h1><p>Cola aqui a tua chave de leitura do GoatCounter. Fica guardada só neste browser.</p>
-<form id="f"><label for="k">Chave de leitura</label><input id="k" type="password" autocomplete="off" spellcheck="false" required><button type="submit">Abrir o painel</button></form></section>
+<section id="login" hidden><h1>Painel privado</h1><p>Cola a tua chave de leitura do GoatCounter uma única vez. Fica gravada neste browser até carregares em "Sair".</p>
+<p id="lmsg" class="err" role="alert"></p>
+<form id="f"><input class="u" type="text" name="username" autocomplete="username" value="painel" readonly tabindex="-1" aria-hidden="true"><label for="k">Chave de leitura</label><input id="k" type="password" name="password" autocomplete="current-password" spellcheck="false" required><button type="submit">Abrir o painel</button></form></section>
 <p id="msg" role="status"></p>
 <section id="data" hidden>
 <div class="seg" id="range" role="group" aria-label="Período"><button type="button" data-d="1">Hoje</button><button type="button" data-d="7">7 dias</button><button type="button" data-d="30">30 dias</button><button type="button" data-d="90">90 dias</button></div>

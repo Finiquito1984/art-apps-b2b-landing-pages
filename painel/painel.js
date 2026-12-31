@@ -25,7 +25,7 @@ Object.keys(weeks).sort().reverse().forEach(function(w){var known=b.at&&w<=iso(m
 [w.slice(8)+'/'+w.slice(5,7)+(w===now?' (a decorrer)':''),w<'2026-12-28'?'–':weeks[w].v,w<'2026-12-28'?'–':weeks[w].k,b.users&&b.users[w]!==undefined?b.users[w]:'–',known?(b.cust[w]||0):'–'].forEach(function(x){r.appendChild(el('td','',typeof x==='number'?x.toLocaleString('pt-PT'):x))});tb.appendChild(r)});
 $('fnote').textContent=(b.at?'Vendas e utilizadores do ficheiro de '+b.at.split('-').reverse().join('/')+', com '+b.total+' clientes no total. ':'Faltam as vendas e os utilizadores: escolhe o ficheiro art-apps-dados.json ou ART-Apps-Export.json. ')+'O ficheiro é lido só neste browser e não é enviado. As lojas mostram utilizadores ativos, não instalações por semana. O contador do site começou a 31/12/2026.'}
 function msg(t){$('msg').textContent=t||''}
-function login(t){clearTimeout(timer);$('login').hidden=false;$('data').hidden=true;$('tools').hidden=true;msg(t)}
+function login(t){clearTimeout(timer);$('login').hidden=false;$('data').hidden=true;$('tools').hidden=true;msg('');$('lmsg').textContent=t||''}
 var last=0;
 // at most 4 requests a second
 function call(path,q){var w=Math.max(0,last+300-Date.now());last=Date.now()+w;return new Promise(function(r){setTimeout(r,w)}).then(function(){
@@ -74,9 +74,9 @@ table('Aparelhos',r[5].map(function(x){return[SIZE[x.id]||x.name||x.id,x.count]}
 $('data').hidden=false;msg('');$('when').textContent='Atualizado às '+new Date().toLocaleTimeString('pt-PT',{hour:'2-digit',minute:'2-digit'})+'. Volta a atualizar sozinho de 5 em 5 minutos. Um clique em instalar não garante que a extensão foi instalada.';
 timer=setTimeout(load,300000)
 }).catch(function(x){if(id!==run)return;
-if(x.status===401||x.status===403){try{localStorage.removeItem(KEY)}catch(e){}login('O GoatCounter não aceitou esta chave. Confirma que a copiaste inteira e que tem a permissão "Read statistics".');return}
+if(x.status===401||x.status===403){login('O GoatCounter não aceitou esta chave (erro '+x.status+'). Confirma que a copiaste inteira e que tem a permissão "Read statistics".');return}
 msg(x.status===429?'Demasiados pedidos seguidos. Espera um minuto e carrega em Atualizar.':x.status?'O GoatCounter respondeu com o erro '+x.status+'. Tenta mais tarde.':x.message==='http'||x instanceof TypeError?'Não consegui ligar ao GoatCounter. Se usas bloqueador de anúncios, desliga-o em art-apps.com e carrega em Atualizar.':'Não consegui ler a resposta do GoatCounter.')})}
-$('f').addEventListener('submit',function(e){e.preventDefault();var k=$('k').value.trim();if(!k)return;try{localStorage.setItem(KEY,k)}catch(x){return msg('Este browser não deixa guardar a chave.')}$('k').value='';load()});
+$('f').addEventListener('submit',function(e){e.preventDefault();var k=$('k').value.trim();if(!k)return;try{localStorage.setItem(KEY,k)}catch(x){return msg('Este browser não deixa guardar a chave.')}$('k').value='';if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(function(){});load()});
 $('range').addEventListener('click',function(e){var b=e.target.closest('button');if(b){days=+b.dataset.d;load()}});
 $('file').addEventListener('change',function(){var f=this.files[0],i=this;if(!f)return;f.text().then(function(t){readBiz(JSON.parse(t.replace(/^\uFEFF/,'')));msg('');funnel()}).catch(function(){msg('Não consegui ler esse ficheiro. Tem de ser o art-apps-dados.json ou o ART-Apps-Export.json.')}).then(function(){i.value=''})});
 $('reload').addEventListener('click',load);
