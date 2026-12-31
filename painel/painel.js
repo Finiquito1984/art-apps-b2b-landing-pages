@@ -70,6 +70,8 @@ table('Cliques, por loja',sum(ev,function(h){var s=h.path.split('/')[2];return S
 table('Cliques, por língua da página',sum(ev,function(h){return lang(h.path.split('/')[3]||'en')}));
 var ph=r[0].filter(function(h){return h.event&&h.path.indexOf('phone/')===0}),PH={tap:'Tentaram instalar',email:'Enviaram o link por email',copy:'Copiaram o link'};
 table('No telemóvel',sum(ph,function(h){var a=h.path.split('/')[2];return PH[a]||a}),'Ainda ninguém tentou instalar pelo telemóvel neste período.');
+var FB={'opt-easy':'Fácil de usar','opt-time':'Poupa tempo','opt-hard':'Difícil de usar','opt-broken':'Algo não funcionou','opt-missing':'Falta uma função','opt-price':'Demasiado cara','improve':'Abriu o email de sugestão','review-chrome':'Foi avaliar no Chrome','review-edge':'Foi avaliar no Edge','review-firefox':'Foi avaliar no Firefox'};
+table('Opiniões, por extensão',sum(r[0].filter(function(h){return h.event&&h.path.indexOf('feedback/')===0}),function(h){var p=h.path.split('/');return p[1]+' · '+(FB[p[2]]||p[2])}),'Ainda ninguém deu opinião neste período.');
 table('Aparelhos',r[5].map(function(x){return[SIZE[x.id]||x.name||x.id,x.count]}));
 $('data').hidden=false;msg('');$('when').textContent='Atualizado às '+new Date().toLocaleTimeString('pt-PT',{hour:'2-digit',minute:'2-digit'})+'. Volta a atualizar sozinho de 5 em 5 minutos. Um clique em instalar não garante que a extensão foi instalada.';
 timer=setTimeout(load,300000)

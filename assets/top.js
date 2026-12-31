@@ -1,6 +1,7 @@
-// Language and theme menus at the top of every page. Only the theme choice is stored, in this browser. Also loads the visit counter (stats.js) and, on phones and tablets, the "works on a computer" notice (phone.js).
+// Language and theme menus at the top of every page. Only the theme choice is stored, in this browser. Also loads the visit counter (stats.js) the review and suggestion block (feedback.js) and, on phones and tablets, the "works on a computer" notice (phone.js).
 (function(){
-var g=document.createElement('script');g.async=true;g.src=document.currentScript.src.replace('top.js','stats.js');document.head.appendChild(g);
+var g=document.createElement('script');g.async=false;g.src=document.currentScript.src.replace('top.js','stats.js');document.head.appendChild(g);
+var k=document.createElement('script');k.async=false;k.src=g.src.replace('stats.js','feedback.js');document.head.appendChild(k);
 if(/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)||(/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1)){var f=document.createElement('script');f.async=true;f.src=g.src.replace('stats.js','phone.js');document.head.appendChild(f)}
 var d=document,h=d.documentElement,q=matchMedia('(prefers-color-scheme:dark)'),mode='auto';
 try{mode=localStorage.getItem('theme')||'auto'}catch(e){}
