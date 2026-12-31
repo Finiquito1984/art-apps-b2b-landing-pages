@@ -1,0 +1,16 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src https://artapps.goatcounter.com; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>Painel · ART Apps</title>
+<link rel="icon" href="../assets/img/invoiceszip-icon128.png"><link rel="stylesheet" href="painel.css"></head><body>
+<header><b>ART Apps <span>Painel de visitas</span></b><div id="tools" hidden><button id="reload" type="button">Atualizar</button><button id="forget" type="button">Sair</button></div></header>
+<main>
+<section id="login" hidden><h1>Painel privado</h1><p>Cola aqui a tua chave de leitura do GoatCounter. Fica guardada só neste browser.</p>
+<form id="f"><label for="k">Chave de leitura</label><input id="k" type="password" autocomplete="off" spellcheck="false" required><button type="submit">Abrir o painel</button></form></section>
+<p id="msg" role="status"></p>
+<section id="data" hidden>
+<div class="seg" id="range" role="group" aria-label="Período"><button type="button" data-d="1">Hoje</button><button type="button" data-d="7">7 dias</button><button type="button" data-d="30">30 dias</button><button type="button" data-d="90">90 dias</button></div>
+<div class="kpis"><div><b id="visits"></b><span>visitas a páginas</span></div><div><b id="clicks"></b><span>cliques em instalar</span></div><div><b id="rate"></b><span>cliques por 100 visitas</span></div></div>
+<h2>Visitas e cliques por dia</h2><div id="chart"></div>
+<div class="grid" id="tables"></div>
+<p class="note" id="when"></p>
+</section></main><script src="painel.js"></script></body></html>
