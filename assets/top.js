@@ -4,7 +4,7 @@ var d=document,h=d.documentElement,q=matchMedia('(prefers-color-scheme:dark)'),m
 try{mode=localStorage.getItem('theme')||'auto'}catch(e){}
 function paint(){h.dataset.theme=mode==='auto'?(q.matches?'dark':'light'):mode}
 paint();if(q.addEventListener)q.addEventListener('change',function(){paint()});
-var L=[['en','EN','English',''],['de','DE','Deutsch','de/'],['fr','FR','Français','fr/'],['es','ES','Español','es/'],['it','IT','Italiano','it/'],['ja','JA','日本語','ja/'],['pt-BR','PT','Português (Brasil)','pt-br/']];
+var L=[["en","EN","English",""],["es","ES","Español","es/"],["fr","FR","Français","fr/"],["pt-PT","PT","Português (Portugal)","pt/"],["pt-BR","BR","Português (Brasil)","pt-br/"],["de","DE","Deutsch","de/"],["ja","JA","日本語","ja/"],["it","IT","Italiano","it/"]];
 // language, theme, auto, light, dark, "home page in another language"
 var T={en:['Language','Theme','Automatic','Light','Dark','This page is not translated. Home page in:'],
 de:['Sprache','Design','Automatisch','Hell','Dunkel','Hier nicht verfügbar. Startseite auf:'],
@@ -12,7 +12,8 @@ fr:['Langue','Thème','Automatique','Clair','Sombre','Page non traduite. Page d�
 es:['Idioma','Tema','Automático','Claro','Oscuro','Esta página no está traducida. Inicio en:'],
 it:['Lingua','Tema','Automatico','Chiaro','Scuro','Pagina non tradotta. Pagina iniziale in:'],
 ja:['言語','テーマ','自動','ライト','ダーク','このページの翻訳はありません。トップページ：'],
-'pt-BR':['Idioma','Tema','Automático','Claro','Escuro','Esta página não foi traduzida. Página inicial em:']};
+'pt-BR':['Idioma','Tema','Automático','Claro','Escuro','Esta página não foi traduzida. Página inicial em:'],
+'pt-PT':['Idioma','Tema','Automático','Claro','Escuro'],'zh-Hans':['语言','主题','自动','浅色','深色'],hi:['भाषा','थीम','अपने आप','हल्की','गहरी'],ar:['اللغة','المظهر','تلقائي','فاتح','داكن'],bn:['ভাষা','থিম','স্বয়ংক্রিয়','হালকা','গাঢ়'],ru:['Язык','Тема','Автоматически','Светлая','Тёмная'],id:['Bahasa','Tema','Otomatis','Terang','Gelap'],ur:['زبان','تھیم','خودکار','ہلکی','گہری'],mr:['भाषा','थीम','आपोआप','फिकट','गडद'],vi:['Ngôn ngữ','Giao diện','Tự động','Sáng','Tối'],tr:['Dil','Tema','Otomatik','Açık','Koyu'],ko:['언어','테마','자동','밝게','어둡게'],pl:['Język','Motyw','Automatyczny','Jasny','Ciemny'],nl:['Taal','Thema','Automatisch','Licht','Donker']};
 var I={auto:'<circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/>',light:'<circle cx="12" cy="12" r="4"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M18.7 5.3l-2.1 2.1M7.4 16.6l-2.1 2.1"/>',dark:'<path d="M20 14.2A8.3 8.3 0 0 1 9.8 4 8.3 8.3 0 1 0 20 14.2z"/>'};
 function icon(k){return '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+I[k]+'</svg>'}
 function build(){
@@ -22,7 +23,7 @@ d.querySelectorAll('link[rel=alternate][hreflang]').forEach(function(a){alt[a.hr
 function item(l){var on=l===cur;return '<a lang="'+l[0]+'" hreflang="'+l[0]+'" href="'+(on?'#':alt[l[0]]||'https://art-apps.com/'+l[3])+'"'+(on?' aria-current="page"':'')+'><b>'+l[1]+'</b>'+l[2]+'</a>'}
 var here=L.filter(function(l){return l===cur||alt[l[0]]}),rest=L.filter(function(l){return here.indexOf(l)<0});
 var tb=d.createElement('div');tb.className='tb';
-tb.innerHTML='<details class="tb-m"><summary aria-label="'+t[0]+': '+cur[2]+'" title="'+t[0]+'">'+cur[1]+'<i></i></summary><div class="tb-p">'+here.map(item).join('')+(rest.length?'<p>'+t[5]+'</p>'+rest.map(item).join(''):'')+'</div></details>'+
+tb.innerHTML='<details class="tb-m"><summary aria-label="'+t[0]+': '+cur[2]+'" title="'+t[0]+'">'+cur[1]+'<i></i></summary><div class="tb-p tb-l"><div>'+here.map(item).join('')+'</div>'+(rest.length?'<p>'+(t[5]||T.en[5])+'</p><div>'+rest.map(item).join('')+'</div>':'')+'</div></details>'+
 '<details class="tb-m"><summary title="'+t[1]+'"></summary><div class="tb-p">'+['auto','light','dark'].map(function(k,i){return '<button type="button" data-mode="'+k+'">'+icon(k)+t[2+i]+'</button>'}).join('')+'</div></details>';
 var m=tb.querySelectorAll('details');
 function show(){var s=m[1].querySelector('summary');s.innerHTML=icon(mode)+'<i></i>';s.setAttribute('aria-label',t[1]+': '+t[2+['auto','light','dark'].indexOf(mode)]);m[1].querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.mode===mode)})}
