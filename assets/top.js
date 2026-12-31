@@ -1,5 +1,6 @@
-// Language and theme menus at the top of every page. No network calls; only the theme choice is stored, in this browser.
+// Language and theme menus at the top of every page. Only the theme choice is stored, in this browser. Also loads the visit counter (stats.js).
 (function(){
+var g=document.createElement('script');g.async=true;g.src=document.currentScript.src.replace('top.js','stats.js');document.head.appendChild(g);
 var d=document,h=d.documentElement,q=matchMedia('(prefers-color-scheme:dark)'),mode='auto';
 try{mode=localStorage.getItem('theme')||'auto'}catch(e){}
 function paint(){h.dataset.theme=mode==='auto'?(q.matches?'dark':'light'):mode}

@@ -1,6 +1,6 @@
 # ART Apps B2B — landing pages (deploy em 2 minutos, 0 €)
 
-Site 100% estático: sem build, sem servidores, sem trackers, sem CDNs.
+Site 100% estático: sem build, sem servidores, sem CDNs. Contador de visitas: GoatCounter, sem cookies (`assets/stats.js` + `assets/count.js`, carregados por `assets/top.js`).
 
 ## GitHub Pages
 1. Criar repositório público `art-apps-b2b-landing-pages` em github.com/Finiquito1984.
