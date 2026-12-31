@@ -4,7 +4,7 @@ var d=document,h=d.documentElement,q=matchMedia('(prefers-color-scheme:dark)'),m
 try{mode=localStorage.getItem('theme')||'auto'}catch(e){}
 function paint(){h.dataset.theme=mode==='auto'?(q.matches?'dark':'light'):mode}
 paint();if(q.addEventListener)q.addEventListener('change',function(){paint()});
-var L=[["en","EN","English",""],["es","ES","Español","es/"],["fr","FR","Français","fr/"],["pt-PT","PT","Português (Portugal)","pt/"],["pt-BR","BR","Português (Brasil)","pt-br/"],["de","DE","Deutsch","de/"],["ja","JA","日本語","ja/"],["it","IT","Italiano","it/"]];
+var L=[["en","EN","English",""],["zh-Hans","ZH","简体中文","zh/"],["hi","HI","हिन्दी","hi/"],["es","ES","Español","es/"],["ar","AR","العربية","ar/"],["fr","FR","Français","fr/"],["bn","BN","বাংলা","bn/"],["pt-PT","PT","Português (Portugal)","pt/"],["pt-BR","BR","Português (Brasil)","pt-br/"],["ru","RU","Русский","ru/"],["id","ID","Bahasa Indonesia","id/"],["ur","UR","اردو","ur/"],["de","DE","Deutsch","de/"],["ja","JA","日本語","ja/"],["mr","MR","मराठी","mr/"],["vi","VI","Tiếng Việt","vi/"],["tr","TR","Türkçe","tr/"],["ko","KO","한국어","ko/"],["it","IT","Italiano","it/"],["pl","PL","Polski","pl/"],["nl","NL","Nederlands","nl/"]];
 // language, theme, auto, light, dark, "home page in another language"
 var T={en:['Language','Theme','Automatic','Light','Dark','This page is not translated. Home page in:'],
 de:['Sprache','Design','Automatisch','Hell','Dunkel','Hier nicht verfügbar. Startseite auf:'],
