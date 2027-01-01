@@ -1,5 +1,6 @@
 // Edit ONLY this file once the extensions are published: paste the Edge product ID and AMO slug (or full URLs).
 window.ART_STORE_LINKS={
+  threaddossier:{edge:"",firefox:""},
   facturbox:{edge:"https://microsoftedge.microsoft.com/addons/detail/ppfjggkfinaollibieohknhhgbnalflh",firefox:"facturbox"},
   secqvault:{edge:"https://microsoftedge.microsoft.com/addons/detail/hlibgffmapagfnkceekbnnmipnalggfb",firefox:"secqvault"},
   match3way:{edge:"https://microsoftedge.microsoft.com/addons/detail/lokokcnkhccmglnjfiagoageddplbnmj",firefox:"match3way"},
