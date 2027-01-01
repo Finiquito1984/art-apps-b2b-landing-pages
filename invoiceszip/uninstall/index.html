@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>InvoicesZip uninstalled | ART Apps</title>
+<link rel="icon" href="../../assets/img/invoiceszip-icon128.png">
+<link rel="stylesheet" href="../../assets/styles.css">
+<style>
+.un-hero{background:#00463c;color:#fff;padding:36px max(5vw,16px) 40px;text-align:center}
+.un-hero img{border-radius:14px}
+.un-hero h1{font-size:clamp(26px,4vw,38px);margin:.3em 0}
+.un-hero p{color:#d5e6e0;max-width:680px;margin:0 auto}
+.un-card{max-width:680px;margin:32px auto 48px;border:1px solid var(--line);border-radius:14px;padding:24px}
+.un-card h2{font-size:22px;margin-top:0}
+.un-opts{display:grid;gap:8px;margin:12px 0}
+.un-opts label{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:8px;padding:10px 12px;cursor:pointer}
+.un-opts label:has(input:checked){border-color:var(--pri);background:#ecfdf5}
+.un-card textarea{width:100%;font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;min-height:80px}
+.un-actions{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:14px}
+.un-actions button{font:inherit;font-weight:700;border:0;border-radius:8px;padding:12px 22px;background:#ff6f59;color:#1d0c08;cursor:pointer}
+.un-actions button:disabled{opacity:.6;cursor:default}
+.un-note{color:var(--mut);font-size:14px}
+.un-hp{position:absolute;left:-9999px}
+.un-lang{font-size:14px}
+.un-status{margin-top:12px;font-weight:600}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header class="top"><a class="brand" href="https://art-apps.com/">ART Apps</a><nav><a href="https://art-apps.com/invoiceszip/" id="nav-product">InvoicesZip</a><a href="https://finiquito1984.github.io/invoice-bulk-downloader-privacy/" id="nav-privacy">Privacy</a></nav></header>
+<section class="un-hero">
+<img src="../../assets/img/invoiceszip-icon128.png" width="64" height="64" alt="">
+<h1 id="t-title">InvoicesZip has been uninstalled</h1>
+<p id="t-lead">Sorry to see you go. If you have a moment, tell us why. It is optional and anonymous.</p>
+</section>
+<main>
+<div class="un-card">
+<p class="un-lang"><a href="#" id="lang-switch" lang="pt-PT" hreflang="pt-PT">Português</a></p>
+<form id="form" novalidate>
+<h2 id="t-question">Why did you uninstall InvoicesZip?</h2>
+<div class="un-opts" id="opts"></div>
+<label for="text" id="t-textlabel">Anything else? (optional, please do not include personal details)</label>
+<textarea id="text" maxlength="200"></textarea>
+<input class="un-hp" type="text" id="website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="un-actions">
+<button type="submit" id="send">Send</button>
+<span class="un-note" id="t-note">Optional and anonymous. We only receive the reason, your text, the extension version, the language and the browser type.</span>
+</div>
+<p class="un-status" id="status" role="status"></p>
+</form>
+<p id="t-reinstall" class="un-note">Changed your mind? You can <a href="https://art-apps.com/invoiceszip/">install InvoicesZip again</a>.</p>
+</div>
+</main>
+<footer>Not affiliated with Amazon or Temu. ART Apps.</footer>
+<script>
+(function () {
+  "use strict";
+  // Public Web3Forms access key (same as the InvoicesZip contact form). The destination inbox is set in the Web3Forms dashboard.
+  var ENDPOINT = "https://api.web3forms.com/submit";
+  var ACCESS_KEY = "81f03815-9325-4cdf-a733-22824060ea69";
+  var MAX = 200;
+  var T = {
+    en: {
+      htmlLang: "en", docTitle: "InvoicesZip uninstalled | ART Apps",
+      title: "InvoicesZip has been uninstalled",
+      lead: "Sorry to see you go. If you have a moment, tell us why. It is optional and anonymous.",
+      question: "Why did you uninstall InvoicesZip?",
+      opts: [["notworking", "It did not work as I expected"], ["missing", "It was missing something I needed"], ["hard", "It was difficult to use"], ["noneed", "I no longer need it"], ["other", "Another reason"]],
+      textlabel: "Anything else? (optional, please do not include personal details)",
+      send: "Send",
+      note: "Optional and anonymous. We only receive the reason, your text, the extension version, the language and the browser type.",
+      thanks: "Thank you for your feedback!",
+      failed: "Could not send. You can close this page.",
+      empty: "Please choose a reason or write a short note.",
+      privacy: "Privacy", product: "InvoicesZip",
+      reinstall: "Changed your mind? You can <a href=\"https://art-apps.com/invoiceszip/\">install InvoicesZip again</a>.",
+      switchLabel: "Português", switchLang: "pt"
+    },
+    pt: {
+      htmlLang: "pt-PT", docTitle: "InvoicesZip desinstalada | ART Apps",
+      title: "A InvoicesZip foi desinstalada",
+      lead: "Lamentamos que tenha saído. Se tiver um momento, diga-nos porquê. É opcional e anónimo.",
+      question: "Porque desinstalou a InvoicesZip?",
+      opts: [["notworking", "Não funcionou como esperava"], ["missing", "Faltava algo de que precisava"], ["hard", "Era difícil de usar"], ["noneed", "Já não preciso dela"], ["other", "Outro motivo"]],
+      textlabel: "Mais alguma coisa? (opcional, não inclua dados pessoais)",
+      send: "Enviar",
+      note: "Opcional e anónimo. Só recebemos o motivo, o seu texto, a versão da extensão, a língua e o tipo de browser.",
+      thanks: "Obrigado pelo seu comentário!",
+      failed: "Não foi possível enviar. Pode fechar esta página.",
+      empty: "Escolha um motivo ou escreva uma nota curta.",
+      privacy: "Privacidade", product: "InvoicesZip",
+      reinstall: "Mudou de ideias? Pode <a href=\"https://art-apps.com/pt/invoiceszip/\">voltar a instalar a InvoicesZip</a>.",
+      switchLabel: "English", switchLang: "en"
+    }
+  };
+
+  function scrub(input) {
+    var s = String(input == null ? "" : input);
+    s = s.replace(/\S*@\S*/g, " ");
+    s = s.replace(/\+?\(?\d(?:[\d\s().\/\-]*\d)?/g, function (m) { return ((m.match(/\d/g) || []).length >= 7 ? " " : m); });
+    s = s.replace(/[<>]/g, " ").replace(/\s+/g, " ").trim();
+    return s.slice(0, MAX);
+  }
+  function genericBrowser(ua) {
+    ua = String(ua || "");
+    if (/Edg\//.test(ua)) return "edge";
+    if (/Firefox\//.test(ua)) return "firefox";
+    if (/Chrome\/|Chromium\//.test(ua)) return "chrome";
+    return "other";
+  }
+  var q = new URLSearchParams(location.search);
+  var rawLang = String(q.get("lang") || "").replace(/_/g, "-").toLowerCase();
+  var lang = /^pt\b/.test(rawLang) ? "pt" : (rawLang ? "en" : (/^pt\b/i.test(navigator.language || "") ? "pt" : "en"));
+  var version = String(q.get("v") || "");
+  if (!/^\d+(\.\d+){0,3}$/.test(version)) version = "";
+  var uiLang = /^[a-z]{2,3}(-[a-z0-9]{2,8})?$/.test(rawLang) ? rawLang : "";
+
+  function render() {
+    var t = T[lang];
+    document.documentElement.lang = t.htmlLang;
+    document.title = t.docTitle;
+    document.getElementById("t-title").textContent = t.title;
+    document.getElementById("t-lead").textContent = t.lead;
+    document.getElementById("t-question").textContent = t.question;
+    document.getElementById("t-textlabel").textContent = t.textlabel;
+    document.getElementById("send").textContent = t.send;
+    document.getElementById("t-note").textContent = t.note;
+    document.getElementById("nav-privacy").textContent = t.privacy;
+    document.getElementById("t-reinstall").innerHTML = t.reinstall;
+    var sw = document.getElementById("lang-switch");
+    sw.textContent = t.switchLabel;
+    sw.onclick = function (e) { e.preventDefault(); lang = t.switchLang; render(); };
+    var box = document.getElementById("opts");
+    var checked = (box.querySelector("input:checked") || {}).value;
+    box.textContent = "";
+    t.opts.forEach(function (o) {
+      var l = document.createElement("label");
+      var i = document.createElement("input");
+      i.type = "radio"; i.name = "reason"; i.value = o[0];
+      if (checked === o[0]) i.checked = true;
+      var s = document.createElement("span");
+      s.textContent = o[1];
+      l.appendChild(i); l.appendChild(s); box.appendChild(l);
+    });
+  }
+  render();
+
+  document.getElementById("form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var t = T[lang];
+    var status = document.getElementById("status");
+    if (document.getElementById("website").value) return;
+    var picked = document.querySelector("input[name=reason]:checked");
+    var text = scrub(document.getElementById("text").value);
+    if (!picked && !text) { status.textContent = t.empty; return; }
+    var payload = {
+      access_key: ACCESS_KEY,
+      subject: "InvoicesZip feedback (uninstall)",
+      from_name: "InvoicesZip feedback",
+      source: "uninstall",
+      option: picked ? picked.value : "(none)",
+      text: text || "(none)",
+      version: version,
+      language: uiLang || lang,
+      browser: genericBrowser(navigator.userAgent)
+    };
+    var btn = document.getElementById("send");
+    btn.disabled = true;
+    fetch(ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      credentials: "omit",
+      referrerPolicy: "no-referrer",
+      body: JSON.stringify(payload)
+    }).then(function (r) { return r.json(); }).then(function (d) {
+      status.textContent = d && (d.success === true || d.success === "true") ? t.thanks : t.failed;
+    }).catch(function () { status.textContent = t.failed; btn.disabled = false; });
+  });
+})();
+</script>
+</body>
+</html>
