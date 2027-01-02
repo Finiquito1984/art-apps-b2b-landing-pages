@@ -12,7 +12,7 @@
 
 ### InvoicesZip for Amazon and Temu
 
-- Problem solved: Download all Amazon invoices at once, and Temu order receipts or order summaries (not tax invoices), as a ZIP with a CSV summary.
+- Problem solved: Download all Amazon invoices at once, and Temu order summaries (not tax invoices), as a ZIP with a CSV summary.
 - Works with: Amazon (23 stores, including Amazon Business) and temu.com (desktop, signed in)
 - Price: Free: 20 documents per calendar month. Pro: $3.99/month or $29.99/year
 - Browsers: Chrome, Edge, Firefox
@@ -255,7 +255,7 @@
 - [Télécharger toutes ses factures Amazon en une fois : 4 méthodes](https://art-apps.com/guides/telecharger-toutes-factures-amazon/) (Français)
 - [Come scaricare tutte le fatture Amazon in una volta](https://art-apps.com/guides/scaricare-tutte-fatture-amazon/) (Italiano)
 - [Amazonの領収書・適格請求書をまとめてダウンロードする方法](https://art-apps.com/guides/amazon-ryoshusho-ikkatsu-download/) (日本語)
-- [How to download all your Temu receipts at once](https://art-apps.com/guides/download-all-temu-invoices/) (English)
+- [How to download all your Temu order summaries at once](https://art-apps.com/guides/download-all-temu-invoices/) (English)
 
 ## Notes
 

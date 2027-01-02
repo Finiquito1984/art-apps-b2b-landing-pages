@@ -10,7 +10,7 @@
 
 ## Extensions
 
-- [InvoicesZip for Amazon and Temu](https://art-apps.com/invoiceszip/): Download all Amazon invoices at once, and Temu order receipts or order summaries (not tax invoices), as a ZIP with a CSV summary. Price: Free: 20 documents per calendar month. Pro: $3.99/month or $29.99/year. Browsers: Chrome, Edge, Firefox. Stores: [Chrome Web Store](https://chromewebstore.google.com/detail/invoiceszip-for-amazon/gpkofpbkdpjidijjfligaeoaiodjngkk), [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/invoiceszip-for-amazon/okhemahebpnejcnijbbkkcolielkghhd), [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/invoiceszip-for-amazon/).
+- [InvoicesZip for Amazon and Temu](https://art-apps.com/invoiceszip/): Download all Amazon invoices at once, and Temu order summaries (not tax invoices), as a ZIP with a CSV summary. Price: Free: 20 documents per calendar month. Pro: $3.99/month or $29.99/year. Browsers: Chrome, Edge, Firefox. Stores: [Chrome Web Store](https://chromewebstore.google.com/detail/invoiceszip-for-amazon/gpkofpbkdpjidijjfligaeoaiodjngkk), [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/invoiceszip-for-amazon/okhemahebpnejcnijbbkkcolielkghhd), [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/invoiceszip-for-amazon/).
 - [VATly](https://art-apps.com/vatly/): Turn Shopify orders into numbered VAT invoices and credit notes in bulk, with EU VAT number checks. Price: Free: 25 documents a month. Pro: $4.99/month or $39.99/year. Browsers: Edge, Firefox. Stores: [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/onogdlofdggonmbodkkjdgmkbinomoib), [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/vatly-vat-invoices-for-shopify/).
 - [Mail2Ledger](https://art-apps.com/mail2ledger/): Turn the invoices in your Gmail into a checked ledger for your accountant (Excel, DATEV, one ZIP). Price: Free: 15 invoices a month. Pro: $3.99/month or $29.99/year. Browsers: Edge, Firefox. Stores: [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/aghnloofpocampfaapicfmfldbhlmfmb), [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/mail2ledger-email-invoices/).
 - [PayoutTidy](https://art-apps.com/payouttidy/): Reconcile Shopify, Stripe and marketplace payouts to the cent and export a balanced journal. Price: Free: one platform and month at a time. Pro: $3.99/month or $29.99/year. Browsers: Edge, Firefox. Stores: [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/kooehndiodenodpgfdeghhmfihdjfkmp), [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/payouttidy/).
@@ -47,7 +47,7 @@
 - [Télécharger toutes ses factures Amazon en une fois : 4 méthodes](https://art-apps.com/guides/telecharger-toutes-factures-amazon/) (Français)
 - [Come scaricare tutte le fatture Amazon in una volta](https://art-apps.com/guides/scaricare-tutte-fatture-amazon/) (Italiano)
 - [Amazonの領収書・適格請求書をまとめてダウンロードする方法](https://art-apps.com/guides/amazon-ryoshusho-ikkatsu-download/) (日本語)
-- [How to download all your Temu receipts at once](https://art-apps.com/guides/download-all-temu-invoices/) (English)
+- [How to download all your Temu order summaries at once](https://art-apps.com/guides/download-all-temu-invoices/) (English)
 
 ## Notes
 
