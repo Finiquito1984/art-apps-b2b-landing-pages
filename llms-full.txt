@@ -1,0 +1,263 @@
+# ART Apps
+
+> ART Apps makes browser extensions that each do one job and give you a finished file. They work locally in your browser: ART Apps has no server that receives your files. Every extension starts free and is sold on its own as a monthly or yearly subscription (prices in USD).
+
+- Website: https://art-apps.com/
+- Support: artapps.support@gmail.com
+- Firefox Add-ons publisher page: https://addons.mozilla.org/en-US/firefox/user/20421771/
+- Sitemap: https://art-apps.com/sitemap.xml
+- Short version: https://art-apps.com/llms.txt
+
+## Extensions
+
+### InvoicesZip for Amazon and Temu
+
+- Problem solved: Download all Amazon invoices at once, and Temu order receipts or order summaries (not tax invoices), as a ZIP with a CSV summary.
+- Works with: Amazon (23 stores, including Amazon Business) and temu.com (desktop, signed in)
+- Price: Free: 20 documents per calendar month. Pro: $3.99/month or $29.99/year
+- Browsers: Chrome, Edge, Firefox
+- Page: https://art-apps.com/invoiceszip/
+- Stores: [Chrome Web Store](https://chromewebstore.google.com/detail/invoiceszip-for-amazon/gpkofpbkdpjidijjfligaeoaiodjngkk), [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/invoiceszip-for-amazon/okhemahebpnejcnijbbkkcolielkghhd), [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/invoiceszip-for-amazon/)
+
+### VATly
+
+- Problem solved: Turn Shopify orders into numbered VAT invoices and credit notes in bulk, with EU VAT number checks.
+- Works with: Shopify admin
+- Price: Free: 25 documents a month. Pro: $4.99/month or $39.99/year
+- Browsers: Edge, Firefox
+- Page: https://art-apps.com/vatly/
+- Stores: [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/onogdlofdggonmbodkkjdgmkbinomoib), [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/vatly-vat-invoices-for-shopify/)
+
+### Mail2Ledger
+
+- Problem solved: Turn the invoices in your Gmail into a checked ledger for your accountant (Excel, DATEV, one ZIP).
+- Works with: Gmail
+- Price: Free: 15 invoices a month. Pro: $3.99/month or $29.99/year
+- Browsers: Edge, Firefox
+- Page: https://art-apps.com/mail2ledger/
+- Stores: [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/aghnloofpocampfaapicfmfldbhlmfmb), [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/mail2ledger-email-invoices/)
+
+### PayoutTidy
+
+- Problem solved: Reconcile Shopify, Stripe and marketplace payouts to the cent and export a balanced journal.
+- Works with: Stripe, Shopify, Etsy and eBay statements (files you download)
+- Price: Free: one platform and month at a time. Pro: $3.99/month or $29.99/year
+- Browsers: Edge, Firefox
+- Page: https://art-apps.com/payouttidy/
+- Stores: [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/kooehndiodenodpgfdeghhmfihdjfkmp), [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/payouttidy/)
+
+### FacturBox
+
+- Problem solved: Check e-invoices in bulk before you send them: XRechnung, Factur-X, FatturaPA and Peppol.
+- Works with: E-invoice files (XRechnung 3.0, Factur-X/ZUGFeRD, FatturaPA, Peppol BIS 3.0)
+- Price: Free: up to 3 invoices per batch. Pro: $14.99/month or $109.99/year
+- Browsers: Edge, Firefox
+- Page: https://art-apps.com/facturbox/
+- Stores: [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/ppfjggkfinaollibieohknhhgbnalflh), [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/facturbox/)
+
+### PortalSync
+
+- Problem solved: Copy a web table that runs over many pages into Excel, CSV or Google Sheets.
+- Works with: Multi-page tables on web portals
+- Price: Free: CSV up to 300 rows a day. Pro: $1.99/month or $19.99/year
+- Browsers: Edge, Firefox
+- Page: https://art-apps.com/portalsync/
+- Stores: [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/ekiflpodgmcggjjofaendklaiijflbcm), [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/portalsync-web-tables-excel/)
+
+### SpendPulse
+
+- Problem solved: Find SaaS and AI subscriptions you pay for twice, and upcoming renewals.
+- Works with: Gmail, Outlook or local receipt files
+- Price: Free: up to 10 subscriptions. Pro: $1.99/month or $19.99/year
+- Browsers: Edge, Firefox
+- Page: https://art-apps.com/spendpulse/
+- Stores: [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/bbhncnbgjgoopkcfpmliibcbkdkmidaf), [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/spendpulse-subscription-radar/)
+
+### Match3Way
+
+- Problem solved: Match purchase orders, invoices and goods receipts before you pay.
+- Works with: Purchase orders, invoice PDFs and goods received notes (files)
+- Price: Free: 15 lines per batch. Pro: $19.99/month or $149.99/year
+- Browsers: Edge, Firefox
+- Page: https://art-apps.com/match3way/
+- Stores: [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/lokokcnkhccmglnjfiagoageddplbnmj), [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/match3way/)
+
+### EvidenceVault
+
+- Problem solved: Answer a Stripe or Shopify chargeback with complete evidence, as PDF and ZIP.
+- Works with: Stripe and Shopify disputes
+- Price: Free: 2 exports a month. Pro: $4.99/month or $39.99/year
+- Browsers: Edge, Firefox
+- Page: https://art-apps.com/evidencevault/
+- Stores: [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/kphmnahpnnecpgeakmkkhdnilhdjhgci), [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/evidencevault-chargeback-evide/)
+
+### ReimburseFinder
+
+- Problem solved: Find the money Amazon FBA and Walmart WFS may still owe you, with deadlines.
+- Works with: Amazon FBA and Walmart reports you download
+- Price: Free: one report at a time. Pro: $3.99/month or $29.99/year
+- Browsers: Edge, Firefox
+- Page: https://art-apps.com/reimbursefinder/
+- Stores: [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/hdjeebpgaobfpegejcebcmjljccpoddb), [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/reimbursefinder/)
+
+### ReorderDays
+
+- Problem solved: See days of stock and know when to reorder each product, and how many units.
+- Works with: Inventory and sales reports you download
+- Price: Free: up to 20 SKUs. Pro: $4.99/month or $39.99/year
+- Browsers: Edge, Firefox
+- Page: https://art-apps.com/reorderdays/
+- Stores: [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/nmfdbbogmppljppncbppoodbohbcjagl), [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/reorderdays/)
+
+### StoreClean
+
+- Problem solved: Find and clean the code old apps left in your Shopify theme, on a copy.
+- Works with: Shopify themes
+- Price: Free: unlimited storefront scans. Pro: $3.99/month or $29.99/year
+- Browsers: Edge, Firefox
+- Page: https://art-apps.com/storeclean/
+- Stores: [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/dndajcnpbapbpcnkmgbmfhcanjkbihaa), [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/storeclean-theme-code-cleaner/)
+
+### FeeMargin
+
+- Problem solved: See what you really keep on each marketplace sale after fees.
+- Works with: eBay, Etsy, Shopee, Amazon, Mercado Libre, Walmart and Shopify fees
+- Price: Free: one marketplace and 5 saved SKUs. Pro: $1.99/month or $19.99/year
+- Browsers: Edge, Firefox
+- Page: https://art-apps.com/feemargin/
+- Stores: [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/cahdchkinfchflgndlcoccejcejhcmpm), [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/feemargin/)
+
+### ThermalBatch
+
+- Problem solved: Crop shipping labels in bulk to fit a thermal printer (4×6, 10×15, 10×20).
+- Works with: Marketplace shipping label PDFs
+- Price: Free: up to 20 labels per batch. Pro: $1.99/month or $19.99/year
+- Browsers: Edge, Firefox
+- Page: https://art-apps.com/thermalbatch/
+- Stores: [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/gcajajbojpenkgafnnpjepbddpnlhgmd), [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/thermalbatch/)
+
+### TermTrim
+
+- Problem solved: Find wasted ad spend in search term reports and prepare negative keywords.
+- Works with: PPC search term reports
+- Price: Free: up to 100 rows per report. Pro: $4.99/month or $39.99/year
+- Browsers: Edge, Firefox
+- Page: https://art-apps.com/termtrim/
+- Stores: [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/miojgcddllpocindngnedmmojhimdocn), [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/termtrim/)
+
+### PostageLeak
+
+- Problem solved: Find extra charges, such as carrier re-weighs, on shipping labels and carrier invoices.
+- Works with: Carrier invoices and shipping label reports
+- Price: Free: up to 50 shipments per report. Pro: $4.99/month or $39.99/year
+- Browsers: Edge, Firefox
+- Page: https://art-apps.com/postageleak/
+- Stores: [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/objkchfddmjemjneddgakikkcigphohl), [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/postageleak/)
+
+### ReturnLeak
+
+- Problem solved: See what returns and refunds really cost you, and which products and buyers cost the most.
+- Works with: Returns and refunds reports
+- Price: Free: up to 50 returns per report. Pro: $4.99/month or $39.99/year
+- Browsers: Edge, Firefox
+- Page: https://art-apps.com/returnleak/
+- Stores: [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/alafjehgopdflnhodcppmeebagemicon), [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/returnleak/)
+
+### ShelfFill
+
+- Problem solved: Fill Amazon KDP book details from your CSV or XLSX list, validated first.
+- Works with: kdp.amazon.com
+- Price: Free: validation always free, plus 2 free fills. Pro: $4.99/month or $39.99/year
+- Browsers: Chrome
+- Page: https://art-apps.com/shelffill/
+- Stores: [Chrome Web Store](https://chromewebstore.google.com/detail/shelffill-%E2%80%93-kdp-csv/eaejbdelgooohoefomgkgfnmnmcljifb)
+
+### PayGapDesk
+
+- Problem solved: Run an EU pay gap audit from your payroll file and keep salaries private.
+- Works with: Payroll files
+- Price: Free: 50 employees. Pro: $19.99/month or $149.99/year
+- Browsers: Edge, Firefox
+- Page: https://art-apps.com/paygapdesk/
+- Stores: [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/plmbmaoobdifhheoacjkmcchdongpmcl), [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/paygapdesk/)
+
+### GeoDDSKit
+
+- Problem solved: Check and repair EUDR plot files before you submit to TRACES.
+- Works with: EUDR GeoJSON/plot files
+- Price: Free: 5 plots a file. Pro: $19.99/month or $149.99/year
+- Browsers: Edge, Firefox
+- Page: https://art-apps.com/geoddskit/
+- Stores: [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/ionnjojldndngcechffkkflmcakckjfi), [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/geoddskit/)
+
+### CBAMSheet
+
+- Problem solved: Check CBAM data and estimate certificate costs.
+- Works with: Customs lines, supplier emissions and CBAM XML files
+- Price: Free: up to 25 rows. Pro: $19.99/month or $149.99/year
+- Browsers: Edge, Firefox
+- Page: https://art-apps.com/cbamsheet/
+- Stores: [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/hjonbnemcjckckopfimnknkkehinnkci), [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/cbamsheet/)
+
+### SecQVault
+
+- Problem solved: Fill in SIG Lite, CAIQ and custom security questionnaires with answers you already approved.
+- Works with: Security questionnaire XLSX files
+- Price: Free: up to 15 questionnaire rows. Pro: $19.99/month or $149.99/year
+- Browsers: Edge, Firefox
+- Page: https://art-apps.com/secqvault/
+- Stores: [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/hlibgffmapagfnkceekbnnmipnalggfb), [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/secqvault/)
+
+### NNNCheck
+
+- Problem solved: Check CAM and NNN charges on US commercial leases and draft the dispute letter.
+- Works with: CAM statements and lease files
+- Price: Free: up to 15 CAM statement lines. Pro: $19.99/month or $149.99/year
+- Browsers: Edge, Firefox
+- Page: https://art-apps.com/nnncheck/
+- Stores: [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/anamidebfcpeeapkjemfbaicdafibnck), [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/nnncheck/)
+
+### SBOMPack
+
+- Problem solved: Check SBOM files (CycloneDX, SPDX) for EU CRA, FDA 524B and EO 14028, and write VEX documents.
+- Works with: SBOM files
+- Price: Free: up to 50 components per SBOM. Pro: $19.99/month or $149.99/year
+- Browsers: Edge, Firefox
+- Page: https://art-apps.com/sbompack/
+- Stores: [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/ocaoapfigipioliilhahklcajdngpdjf), [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/sbompack/)
+
+### LoadFileCheck
+
+- Problem solved: Check and repair Concordance and Opticon eDiscovery load files before production.
+- Works with: Concordance .DAT and Opticon .OPT files
+- Price: Free: up to 50 records per load file. Pro: $19.99/month or $149.99/year
+- Browsers: Edge, Firefox
+- Page: https://art-apps.com/loadfilecheck/
+- Stores: [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/bkfadjmabokacmelclbobinchpnkfbnf), [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/loadfilecheck/)
+
+### TraceLot 204
+
+- Problem solved: Check FSMA 204 food traceability records and trace lots backward and forward.
+- Works with: Food traceability records
+- Price: Free: up to 20 records. Pro: $19.99/month or $149.99/year
+- Browsers: Edge, Firefox
+- Page: https://art-apps.com/tracelot204/
+- Stores: [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/gmdklanjhjaccogkpdncaahjffdmgmbd), [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/tracelot204/)
+
+
+## InvoicesZip guides
+
+- [How to download all your Amazon invoices at once](https://art-apps.com/guides/download-all-amazon-invoices/) (English)
+- [Como fazer download de todas as faturas da Amazon de uma vez](https://art-apps.com/guides/como-fazer-download-todas-faturas-amazon/) (Português de Portugal)
+- [Como baixar todas as notas fiscais da Amazon de uma vez](https://art-apps.com/guides/baixar-notas-fiscais-amazon/) (Português do Brasil)
+- [Cómo descargar todas tus facturas de Amazon a la vez](https://art-apps.com/guides/descargar-todas-facturas-amazon/) (Español)
+- [Alle Amazon-Rechnungen auf einmal herunterladen: 4 Wege](https://art-apps.com/guides/amazon-rechnungen-gesammelt-herunterladen/) (Deutsch)
+- [Télécharger toutes ses factures Amazon en une fois : 4 méthodes](https://art-apps.com/guides/telecharger-toutes-factures-amazon/) (Français)
+- [Come scaricare tutte le fatture Amazon in una volta](https://art-apps.com/guides/scaricare-tutte-fatture-amazon/) (Italiano)
+- [Amazonの領収書・適格請求書をまとめてダウンロードする方法](https://art-apps.com/guides/amazon-ryoshusho-ikkatsu-download/) (日本語)
+- [How to download all your Temu receipts at once](https://art-apps.com/guides/download-all-temu-invoices/) (English)
+
+## Notes
+
+- Product pages are available in 21 languages; language versions are listed in the sitemap.
+- Amazon, Temu, Shopify and the other names above are trademarks of their owners. ART Apps is not affiliated with them.
