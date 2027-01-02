@@ -245,6 +245,18 @@
 - Stores: [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/gmdklanjhjaccogkpdncaahjffdmgmbd), [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/tracelot204/)
 
 
+### ThreadDossier
+
+- Problem solved: Save Gmail and Outlook web conversations as one chronological PDF dossier or a ZIP, with attachments.
+- Works with: Gmail and Outlook on the web (outlook.live.com and outlook.office.com)
+- Features: Chronological PDF with an index; ZIP with one PDF per email and attachments; optional removal of repeated quoted text; 100% local in the browser
+- Price: Free: first 3 dossiers, with no watermark. Pro: $4.99/month or $39.99/year
+- Browsers: Chrome
+- Page: https://art-apps.com/threaddossier/
+- FAQ: https://art-apps.com/threaddossier/#faq
+- Stores: [Chrome Web Store](https://chromewebstore.google.com/detail/threaddossier-%E2%80%93-gmail-out/pgniajnohpjmkjogehcbceomhbljndia)
+- Support: artapps.support@gmail.com
+
 ## InvoicesZip guides
 
 - [How to download all your Amazon invoices at once](https://art-apps.com/guides/download-all-amazon-invoices/) (English)
